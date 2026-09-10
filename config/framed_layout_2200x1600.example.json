@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "name": "dual-lamella-framed-layout-2200x1600-example",
+  "reference_size": {
+    "width": 2200,
+    "height": 1600
+  },
+  "scale_coordinates_to_input": true,
+  "blind_denoise": {
+    "target_roi": [670, 1305, 350, 1860],
+    "left_roi": [760, 1120, 370, 970],
+    "right_roi": [760, 1120, 1220, 1840],
+    "left_body_roi": [760, 1120, 370, 970],
+    "right_body_roi": [760, 1120, 1220, 1840],
+    "top_range": [690, 820],
+    "bottom_range": [1170, 1275]
+  },
+  "structure_guidance": {
+    "left_roi": [760, 1120, 370, 970],
+    "right_roi": [760, 1120, 1220, 1840],
+    "top_range": [690, 820],
+    "bottom_range": [1170, 1275],
+    "central_lock_roi": [680, 1280, 990, 1225],
+    "strengths": [0.12, 0.16, 0.20, 0.24],
+    "maximum_horizontal_displacement_px": 5.0,
+    "maximum_vertical_displacement_px": 5.0,
+    "minimum_global_ssim": 0.965
+  }
+}
